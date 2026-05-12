@@ -9,13 +9,13 @@ import { getFirestore, doc, setDoc, onSnapshot, updateDoc, increment } from 'fir
  * Linked to your project: pinyin-pals-de61f
  */
 const userConfig = {
-  apiKey: "AIzaSyC-ptsJyDzYa1PBLQSI24MK8xvyTgDfw6c",
-  authDomain: "pinyin-pals-de61f.firebaseapp.com",
-  projectId: "pinyin-pals-de61f",
-  storageBucket: "pinyin-pals-de61f.firebasestorage.app",
-  messagingSenderId: "397233575474",
-  appId: "1:397233575474:web:af43ecb633579e786c0e2b",
-  measurementId: "G-T5R10D64V5"
+  apiKey: "AIzaSyCiWkFhYNNJItyqju9Bf950iowdT1NJMwk",
+  authDomain: "pinyin-fca57.firebaseapp.com",
+  projectId: "pinyin-fca57",
+  storageBucket: "pinyin-fca57.firebasestorage.app",
+  messagingSenderId: "225733363741",
+  appId: "1:225733363741:web:3f981d030ee7cb9b8a5ef4",
+  measurementId: "G-EY6Y6MTW6J"
 };
 
 const platformConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
